@@ -1,5 +1,7 @@
 # ShopInsight-SQL
 
+### Retail Sales and Customer Analytics using SQL
+
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Type](https://img.shields.io/badge/Project-Personal%20Portfolio-blue)
 
@@ -36,13 +38,21 @@ A retailer records customers, products and orders, but the raw tables do not tel
 ## Project Structure
 
 ```
-Retail-Sales-Customer-Analytics/
+ShopInsight-SQL/
 ├── README.md
-├── RetailSalesAnalytics_Complete.sql     # everything in one file, correct order
+├── ShopInsight-SQL.sql            # complete setup + all queries, in execution order
 ├── database/
 │   ├── 01_create_database.sql
 │   ├── 02_create_tables.sql
 │   └── 03_insert_sample_data.sql
+├── documentation/
+│   ├── expected_outputs.md
+│   ├── github_upload_guide.md
+│   ├── project_description.md
+│   ├── schema_documentation.md
+│   └── validation_notes.md
+├── indexes/
+│   └── 12_indexes.sql
 ├── queries/
 │   ├── 04_basic_queries.sql
 │   ├── 05_aggregate_queries.sql
@@ -51,16 +61,8 @@ Retail-Sales-Customer-Analytics/
 │   ├── 08_ctes_and_case.sql
 │   ├── 09_window_functions.sql
 │   └── 10_business_analysis.sql
-├── views/
-│   └── 11_views.sql
-├── indexes/
-│   └── 12_indexes.sql
-└── documentation/
-    ├── schema_documentation.md
-    ├── expected_outputs.md
-    ├── validation_notes.md
-    ├── project_description.md
-    └── github_upload_guide.md
+└── views/
+    └── 11_views.sql
 ```
 
 ## Database Schema
@@ -167,11 +169,11 @@ Plus customer value segmentation, activity status (Active / At Risk / Lapsed), m
 **Prerequisites:** SQL Server 2016 or later (Express or Developer edition is fine) and SSMS.
 
 **Option A: one file**
-1. Open `RetailSalesAnalytics_Complete.sql` in SSMS.
+1. Open `ShopInsight-SQL.sql` in SSMS.
 2. Press **F5**. The script creates the database, tables, data, views and indexes, then runs every query.
 
 **Option B: step by step**
-Run the files in number order: `01` → `02` → `03`, then any of `04`–`12`. Files `04`–`12` only need `01`–`03` to have run first.
+Run the files in number order: `01` → `02` → `03` (in `database/`), then any of `04`–`12` (in `queries/`, `views/` and `indexes/`). Files `04`–`12` only need `01`–`03` to have run first.
 
 > ⚠️ `01_create_database.sql` drops and recreates `RetailSalesAnalytics` if it already exists.
 
