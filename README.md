@@ -1,4 +1,4 @@
-# Retail Sales and Customer Analytics using SQL
+# ShopInsight-SQL
 
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Type](https://img.shields.io/badge/Project-Personal%20Portfolio-blue)
